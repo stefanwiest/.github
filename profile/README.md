@@ -46,4 +46,4 @@ Every coordination primitive pairs directly with enterprise runtime controls: `C
 - **Personal Engineering Hub:** [github.com/skew202](https://github.com/skew202)
 - **Verification Tooling:** [antislop](https://github.com/skew202/antislop) · [envcheck](https://github.com/envcheck) · [nerfstatus](https://github.com/nerfstatus)
 - **Hugging Face:** [huggingface.co/stefanwiest](https://huggingface.co/stefanwiest)
-- **Substack Column:** [seekingsota.substack.com](https://seekingsota.substack.com)
+- **SeekingSota:** [seekingsota.com](https://seekingsota.com/) (*Systems of causality. Artifacts of human choice.* · [Studio](https://seekingsota.com/studio/) · [Substack](https://seekingsota.substack.com))
